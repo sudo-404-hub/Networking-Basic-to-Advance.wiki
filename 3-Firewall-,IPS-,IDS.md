@@ -98,3 +98,6 @@ Firewalls and virtual private networks (VPNs) work together to secure network tr
 | **Types**                   | Packet-filtering, stateful, proxy     | Network-based (NIDS), host-based (HIDS)| Network-based (NIPS), host-based (HIPS) |
 | **Deployment Location**     | Between trusted and untrusted networks | On network or host                      | On network or host                       |
 
+
+
+## Made by Sudo_404_Hub
